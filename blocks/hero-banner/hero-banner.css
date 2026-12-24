@@ -1,0 +1,16 @@
+.hero-banner {
+  background-color: lightblue;
+  padding: 60px;
+  text-align: center;
+  border: 3px solid blue;
+}
+
+.hero-banner h1 {
+  color: darkblue;
+  font-size: 40px;
+}
+
+.hero-banner p {
+  color: black;
+  font-size: 20px;
+}
